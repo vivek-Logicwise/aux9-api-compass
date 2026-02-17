@@ -6,9 +6,9 @@ namespace aux9_compass.DAL.Respositories
 {
     public sealed class PayerMasterListRepository : IPayerMasterListRepository
     {
-        private readonly ArxCompassContext context;
+        private readonly CompassDbContext context;
 
-        public PayerMasterListRepository(ArxCompassContext context)
+        public PayerMasterListRepository(CompassDbContext context)
         {
             this.context = context;
         }

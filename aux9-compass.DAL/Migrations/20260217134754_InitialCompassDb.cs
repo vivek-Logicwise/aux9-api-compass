@@ -1,3 +1,4 @@
+using System;
 using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
@@ -5,18 +6,18 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace aux9_compass.DAL.Migrations
 {
     /// <inheritdoc />
-    public partial class InitialPayerMasterList : Migration
+    public partial class InitialCompassDb : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
-            // Table tblPayerMasterList already exists in ArxAllyNet; no-op to avoid duplicate create.
+            // Tables already exist in ArxAllyNet (shared with Meda); no-op to avoid duplicate create.
         }
 
         /// <inheritdoc />
         protected override void Down(MigrationBuilder migrationBuilder)
         {
-            // No-op: table is shared with Meda; do not drop.
+            // No-op: tables are shared with Meda; do not drop.
         }
     }
 }

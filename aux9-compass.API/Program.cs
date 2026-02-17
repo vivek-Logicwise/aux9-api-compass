@@ -8,7 +8,6 @@ using aux9_compass.API.Middleware;
 using aux9_compass.API.Swagger;
 using aux9_compass.DAL;
 using aux9_compass.DAL.Interfaces;
-using aux9_compass.DAL.Models;
 using aux9_compass.DAL.Respositories;
 using Ganss.Xss;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
@@ -43,16 +42,12 @@ builder.Services.AddAutoMapper(typeof(AutoMapperProfile).Assembly);
 // DbContext
 builder.Services.AddDbContext<CompassDbContext>(o =>
     o.UseSqlServer(config.GetConnectionString("CompassDb")));
-builder.Services.AddDbContext<ArxCompassContext>(o =>
-    o.UseSqlServer(config.GetConnectionString("CompassDb")));
 
 // DI graph
 builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
-builder.Services.AddScoped<ICompassCenterRepository, CompassCenterRepository>();
 builder.Services.AddScoped<IAuthorizationRepository, AuthorizationRepository>();
 builder.Services.AddScoped<IPayerMasterListRepository, PayerMasterListRepository>();
 
-builder.Services.AddScoped<ICompassCenterManager, CompassCenterManager>();
 builder.Services.AddScoped<IPayerMasterListManager, PayerMasterListManager>();
 builder.Services.AddScoped<IAuthManager, AuthManager>();
 
