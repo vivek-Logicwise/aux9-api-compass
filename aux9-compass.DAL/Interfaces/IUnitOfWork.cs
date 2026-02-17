@@ -4,6 +4,7 @@ namespace aux9_compass.DAL.Interfaces
     {
         ICompassCenterRepository CompassCenterRepository { get; }
         IAuthorizationRepository AuthorizationRepository { get; }
+        IPayerMasterListRepository PayerMasterListRepository { get; }
         Task SaveChangesAsync(CancellationToken ct = default);
     }
 }
